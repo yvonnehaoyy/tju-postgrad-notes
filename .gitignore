@@ -28,3 +28,6 @@ output/
 
 # Classroom recordings are kept locally
 *.m4a
+
+# Editor workspace settings (local only)
+.vscode/
