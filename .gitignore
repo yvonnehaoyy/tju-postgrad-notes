@@ -18,6 +18,7 @@ __pycache__/
 
 # Local scratch/output artifacts (not part of the notes content)
 output/
+/debug.log
 
 # Editor/backup leftovers
 *.bak
